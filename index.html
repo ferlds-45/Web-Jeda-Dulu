@@ -5,15 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jeda Dulu: Panduan Investasi Saham dan Kripto Sesuai Syariah</title>
 <meta name="claude:search" content="Panduan interaktif bernuansa Islami tentang investasi saham dan kripto sesuai prinsip Islam untuk anak muda Indonesia. Isinya daftar periksa sebelum membeli dengan penilaian otomatis, tips syariah per jenis aset, jebakan FOMO, dalil, dan istilah. Berbasis karya tulis ilmiah mata kuliah Agama Islam. Mirip panduan investasi syariah atau cek halal sebelum investasi.">
+<script>if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className+=" js"</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F1F6F2;--surface:#FFFFFF;--ink:#0E2A22;--muted:#47594F;--em:#0F6B50;--em-soft:#DCEBE3;--line:#CBDDD2;--warn:#A9342B;--gold:#D4AF37;--gold-d:#8A6D12;--hero:#08382B;--hero-ink:#F3EFD9;--hero-muted:#B9D0C4;--hd:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;--bd:"Source Sans 3",Calibri,Arial,sans-serif;--ar:"Amiri","Traditional Arabic","Times New Roman",serif;
+:root{--bg:#F1F6F2;--surface:#FFFFFF;--ink:#0E2A22;--muted:#47594F;--em:#0F6B50;--em-soft:#DCEBE3;--line:#CBDDD2;--warn:#A9342B;--gold:#D4AF37;--gold-d:#8A6D12;--hero:#08382B;--mih:#0B4B3A;--hero-ink:#F3EFD9;--hero-muted:#B9D0C4;--hd:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;--bd:"Source Sans 3",Calibri,Arial,sans-serif;--ar:"Amiri","Traditional Arabic","Times New Roman",serif;
 --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1'%3E%3Crect x='14' y='14' width='28' height='28'/%3E%3Crect x='14' y='14' width='28' height='28' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='4'/%3E%3C/g%3E%3C/svg%3E");
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1612;--surface:#12251E;--ink:#E6F0EA;--muted:#A3BBB0;--em:#56C9A6;--em-soft:#183A2F;--line:#24433A;--warn:#F08A80;--gold-d:#D4AF37;--hero:#052119}}
-:root[data-theme="dark"]{--bg:#0A1612;--surface:#12251E;--ink:#E6F0EA;--muted:#A3BBB0;--em:#56C9A6;--em-soft:#183A2F;--line:#24433A;--warn:#F08A80;--gold-d:#D4AF37;--hero:#052119}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1612;--surface:#12251E;--ink:#E6F0EA;--muted:#A3BBB0;--em:#56C9A6;--em-soft:#183A2F;--line:#24433A;--warn:#F08A80;--gold-d:#D4AF37;--hero:#052119;--mih:#0A3A2D}}
+:root[data-theme="dark"]{--bg:#0A1612;--surface:#12251E;--ink:#E6F0EA;--muted:#A3BBB0;--em:#56C9A6;--em-soft:#183A2F;--line:#24433A;--warn:#F08A80;--gold-d:#D4AF37;--hero:#052119;--mih:#0A3A2D}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--bd);-webkit-font-smoothing:antialiased}
@@ -32,9 +33,11 @@ nav .tx{font-size:.95rem}
 .tx{background:none;border:0;padding:.2rem 0;font:600 1rem var(--bd);color:var(--muted);cursor:pointer;text-decoration:none;border-bottom:2px solid transparent}
 .tx:hover{color:var(--ink);border-bottom-color:var(--gold)}
 .tx[aria-pressed="true"],.tx[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--gold-d)}
-.hero{background:var(--hero) var(--star);background-size:56px;color:var(--hero-ink);padding:2.5rem 0 clamp(3rem,7vw,5rem);position:relative}
+.hero{background:var(--hero);color:var(--hero-ink);padding:2.5rem 0 clamp(3rem,7vw,5rem);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:var(--star);background-size:56px;opacity:.07;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
 .hero::after{content:"";position:absolute;inset:auto 0 0;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 20px)}
-.bism{font:400 clamp(1.8rem,4vw,2.6rem)/1.6 var(--ar);color:var(--gold);text-align:center;direction:rtl;margin:0 0 2rem}
+.bism{display:block;width:fit-content;max-width:100%;margin:0 auto 2.4rem;padding:.2rem 2rem .5rem;background:#041C15;border:1px solid rgba(212,175,55,.6);border-radius:999px;font:700 clamp(2.2rem,5.5vw,3.4rem)/1.8 var(--ar);color:#F6DC7A;text-align:center;direction:rtl}
 .hg{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
 .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);font-weight:800;max-width:14ch;color:#fff}
 .hero p.lead{font-size:1.2rem;color:var(--hero-muted);max-width:46ch;margin:1.25rem 0 1.75rem}
@@ -42,10 +45,10 @@ nav .tx{font-size:.95rem}
 .cta:hover{filter:brightness(1.08)}
 .more{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1.4rem}
 .hero .tx{color:var(--hero-muted)}.hero .tx:hover{color:#fff}
-.mihrab{margin:0 auto;width:min(280px,100%);aspect-ratio:3/4;border:3px solid var(--gold);border-radius:999px 999px 14px 14px;box-shadow:0 0 0 7px var(--hero),0 0 0 9px rgba(212,175,55,.55);background:rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:1.6rem 1.4rem 1.8rem;text-align:center}
+.mihrab{margin:0 auto;width:min(300px,100%);min-height:400px;border:3px solid var(--gold);border-radius:999px 999px 14px 14px;box-shadow:0 0 0 7px var(--hero),0 0 0 9px rgba(212,175,55,.55);background:var(--mih);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:1.6rem 1.6rem 2rem;text-align:center}
 .mihrab svg{width:3.2rem;height:3.2rem;margin-bottom:auto;margin-top:1.4rem}
-.mihrab blockquote{margin:0;font:600 1.15rem/1.45 var(--hd);color:#fff}
-.mihrab cite{display:block;margin-top:.6rem;font:400 .85rem var(--bd);color:var(--hero-muted);font-style:normal}
+.mihrab blockquote{margin:1.2rem 0 0;font:700 1.4rem/1.5 var(--hd);color:#FFFFFF}
+.mihrab cite{display:block;margin-top:.8rem;font:600 1rem var(--bd);color:#F6DC7A;font-style:normal}
 section{padding:clamp(2.5rem,6vw,4.5rem) 0}
 .sec-h{max-width:60ch;margin-bottom:2rem}
 .sec-h h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800}
@@ -103,13 +106,23 @@ details .in p{margin:0}details .in b{color:var(--em)}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 2.5rem;margin:0}
 dl div{padding:1rem 0;border-top:1px solid var(--line)}
 dt{font:700 1.15rem var(--hd)}dd{margin:.25rem 0 0;color:var(--muted)}
-footer{background:var(--hero) var(--star);background-size:56px;color:var(--hero-muted);padding:2.5rem 0 3rem;font-size:.95rem}
+footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2rem;font-size:.95rem}
 footer p{margin:0 0 .75rem;max-width:75ch}
 @media (max-width:820px){.hg,.tool{grid-template-columns:1fr}.mihrab{margin-top:1rem}.verdict{position:static}.brand span{display:none}nav{margin-left:0}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.pop,.panel{animation:none!important}}
+.progress{position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;z-index:40}
+header.top{transition:box-shadow .3s}header.top.sc{box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+.pop{animation:pop .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*50ms)}
+.panel:not([hidden]){animation:pop .5s cubic-bezier(.2,.7,.2,1) both}
+.cta,.tx,.chk label,.quotes figure{transition:transform .2s,filter .2s,border-color .2s,color .2s}
+.cta:hover{transform:translateY(-2px)}.quotes figure:hover{transform:translateY(-3px)}
 </style>
 </head>
 <body>
+<div class="progress" id="pg" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
 <a class="brand" href="#atas"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="#D4AF37" stroke-width="2.5"><rect x="12" y="12" width="32" height="32"/><rect x="12" y="12" width="32" height="32" transform="rotate(45 28 28)"/></g></svg><span>Jeda Dulu</span></a>
 <nav aria-label="Navigasi utama"><a class="main" href="#cek">Cek sebelum beli</a><a class="tx" href="#tips">Tips</a><a class="tx" href="#jebakan">Jebakan FOMO</a><a class="tx" href="#dalil">Dalil</a><a class="tx" href="#istilah">Istilah</a></nav>
@@ -180,10 +193,7 @@ footer p{margin:0 0 .75rem;max-width:75ch}
 </div>
 </div></section>
 </main>
-<footer><div class="wrap">
-<p>Disusun dari KTI “Fenomena Fear of Missing Out (FOMO) dan Pandangan Islam pada Investasi Kripto dan Saham di Kalangan Anak Muda Indonesia”, Ferdy Adam Kusuma, Teknik Industri, Universitas Andalas, 2026. Dosen pengampu: Dr. Lara Agnesta Putri, M.Pd.I.</p>
-<p>Situs ini bukan fatwa dan bukan nasihat keuangan. Izin dan pengawasan OJK tidak berarti suatu aset bebas rugi. Untuk keputusan khusus, konsultasikan dengan ulama atau lembaga keuangan syariah, dan periksa izin penyelenggara di OJK.</p>
-</div></footer>
+<footer><div class="wrap"><p>Situs ini bukan fatwa atau nasihat keuangan. Untuk keputusan khusus, konsultasikan dengan ulama atau lembaga keuangan syariah dan periksa izin di OJK.</p></div></footer>
 <script>
 var CHK=[
 ["Saya paham apa yang saya beli dan bagaimana aset ini menghasilkan nilai.","Ilmu, QS. Al-Isra’: 36"],
@@ -249,8 +259,8 @@ document.querySelectorAll(".choice .tx").forEach(function(b){
  b.onclick=function(){st.a=b.dataset.a;st.on[7]=false;save();syncSeg();renderCek()}});
 var flt="semua";
 function renderTips(){
- var h="";TIPS.forEach(function(t){if(flt!=="semua"&&t[0]!==flt)return;
-  h+='<article class="tip"><span class="k '+t[0]+'">'+t[0].charAt(0).toUpperCase()+t[0].slice(1)+"</span><h3>"+t[1]+"</h3><p>"+t[2]+'</p><span class="d">Prinsip: '+t[3]+"</span></article>"});
+ var h="",n=0;TIPS.forEach(function(t){if(flt!=="semua"&&t[0]!==flt)return;
+  h+='<article class="tip pop" style="--i:'+(n++)+'"><span class="k '+t[0]+'">'+t[0].charAt(0).toUpperCase()+t[0].slice(1)+"</span><h3>"+t[1]+"</h3><p>"+t[2]+'</p><span class="d">Prinsip: '+t[3]+"</span></article>"});
  document.getElementById("tips-list").innerHTML=h}
 document.querySelectorAll(".filters .tx").forEach(function(b){
  b.onclick=function(){flt=b.dataset.f;document.querySelectorAll(".filters .tx").forEach(function(x){x.setAttribute("aria-pressed",x===b)});renderTips()}});
@@ -262,6 +272,14 @@ document.querySelectorAll(".tabs .tx").forEach(function(b){b.onclick=function(){
 function route(scroll){var h=location.hash.slice(1);if(TABS.indexOf(h)>-1){showTab(h);if(scroll)document.getElementById("lainnya").scrollIntoView()}}
 window.addEventListener("hashchange",function(){route(true)});
 syncSeg();renderCek();renderTips();route(true);
+
+var pg=document.getElementById("pg"),tp=document.querySelector("header.top"),tk=false;
+function onScroll(){tk=false;var m=document.documentElement.scrollHeight-innerHeight;pg.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")";tp.classList.toggle("sc",scrollY>8)}
+addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+if(document.documentElement.classList.contains("js")){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+ [[".bism",0],[".hg h1",.12],[".hg .lead",.24],[".hg .cta",.36],[".more",.46],[".mihrab",.3],[".sec-h",0],[".tool > div",.05],[".verdict",.2],[".context",0],[".tabs",0]].forEach(function(p){
+  document.querySelectorAll(p[0]).forEach(function(e){e.classList.add("rv");e.style.setProperty("--d",p[1]+"s");io.observe(e)})})}
 </script>
 </body>
 </html>
