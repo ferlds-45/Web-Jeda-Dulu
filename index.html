@@ -147,12 +147,47 @@ nav .btn[aria-current="page"]{background:var(--gold);color:#2C2C2C}
 .pager .tx{font-size:1.2rem;color:var(--ink)}
 .foot{padding:1.2rem 0 2.5rem;color:var(--muted);font-size:.92rem;text-align:center}
 .foot p{margin:0 auto;max-width:70ch}
+/* animasi tambahan */
+@keyframes float{50%{translate:0 -9px}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shine{to{transform:translateX(380%)}}
+@keyframes bump{40%{transform:scale(1.45)}}
+@keyframes nudge{40%{transform:scale(1.04)}}
+@keyframes flip{from{opacity:0;transform:rotateX(-70deg) translateY(10px)}}
+@keyframes grow{from{transform:scaleY(.2);opacity:.3}}
+@keyframes wob{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+@keyframes dash{to{stroke-dashoffset:0}}
+@keyframes down{from{transform:translateY(-100%)}}
+@keyframes wi{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes wo{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+header.top{animation:down .6s ease-out backwards}
+.wipe{position:fixed;inset:0;z-index:140;background:var(--em);transform:scaleX(0);pointer-events:none}
+.wipe.in{transform-origin:left;animation:wi .3s ease-in forwards}
+.wipe.out{transform-origin:right;animation:wo .4s ease-out forwards}
+.bism{position:relative;overflow:hidden;isolation:isolate}
+.bism::before{content:"";position:absolute;top:0;bottom:0;left:0;width:35%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(246,220,122,.22),transparent);transform:translateX(-130%);animation:shine 5s 1.5s ease-in-out infinite}
+.conn path{stroke-dasharray:200;stroke-dashoffset:200}
+.view.on .conn path{animation:dash 1.1s 1s ease-out forwards}
+.view.on .rc .note,.view.on .rc .mihrab{animation:pop .54s ease-out backwards,float 6.5s 1.5s ease-in-out infinite;animation-delay:calc(var(--i,0)*120ms),1.5s}
+.rc .note{--r:2deg}
+.mihrab{transition:transform .2s ease-out}
+.mihrab svg{animation:spin 30s linear infinite}
+.brand:hover svg{animation:spin .9s var(--spring)}
+.btn:hover svg{animation:wob .5s ease-in-out}
+.meter i{transform-origin:bottom}
+.meter i.f{animation:grow .45s var(--spring) backwards;animation-delay:calc(var(--k,0)*40ms)}
+.chk label.just{animation:nudge .45s var(--spring)}
+.chk label.just input{animation:bump .5s var(--spring)}
+.verdict.chg{animation:flip .55s var(--spring);transform-origin:top}
+.traps details[open] .in{animation:pop .45s ease-out backwards}
 @media (max-width:767px){.hg,.tool{grid-template-columns:1fr}.rc{justify-self:center}.asym{grid-template-columns:1fr}.asym>*{grid-column:1/-1!important}.verdict{position:static}.brand span{display:none}.act .conn{display:none}nav{margin-left:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.conn path{stroke-dashoffset:0!important}}
 .rm *{animation:none!important;transition:none!important}
+.rm .conn path{stroke-dashoffset:0}
 </style>
 </head>
 <body data-view="home">
+<div class="wipe" id="wipe" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
 <filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter>
 <symbol id="i-star" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/></symbol>
@@ -292,29 +327,35 @@ var st={a:"saham",on:{}};
 try{var sv=JSON.parse(localStorage.getItem("cek-syariah")||"{}");if(sv.a)st.a=sv.a;if(sv.on)st.on=sv.on}catch(e){}
 function save(){try{localStorage.setItem("cek-syariah",JSON.stringify(st))}catch(e){}}
 function items(){return CHK.concat([EXTRA[st.a]])}
-function renderCek(){
+var lastT="";
+function buildCek(){
  var its=items(),ul=document.getElementById("chk");ul.innerHTML="";
  its.forEach(function(it,i){
   var li=document.createElement("li"),lb=document.createElement("label"),inp=document.createElement("input");
-  lb.className="paper sk"+(st.on[i]?" on":"");inp.type="checkbox";inp.checked=!!st.on[i];
-  inp.onchange=function(){st.on[i]=inp.checked;save();renderCek();document.getElementById("chk").querySelectorAll("input")[i].focus()};
+  lb.className="paper sk";inp.type="checkbox";
+  inp.onchange=function(){st.on[i]=inp.checked;save();if(inp.checked){lb.classList.remove("just");void lb.offsetWidth;lb.classList.add("just")}updCek()};
   var d=document.createElement("div");d.innerHTML="<b></b><small></small>";d.firstChild.textContent=it[0];d.lastChild.textContent="Prinsip: "+it[1];
   if(it[2]){var r=document.createElement("span");r.className="req";r.textContent="WAJIB";d.firstChild.appendChild(r)}
   lb.appendChild(inp);lb.appendChild(d);li.appendChild(lb);ul.appendChild(li)});
- var n=its.length,c=0;its.forEach(function(_,i){if(st.on[i])c++});
+ updCek()}
+function updCek(){
+ var n=items().length,c=0;
+ document.querySelectorAll("#chk label").forEach(function(lb,i){var on=!!st.on[i];lb.classList.toggle("on",on);lb.firstChild.checked=on;if(!on)lb.classList.remove("just");if(on)c++});
  var miss=[3,5].filter(function(i){return !st.on[i]});
  var t,m,cls="";
  if(c===n){t="Layak dipertimbangkan";m="Semua poin terpenuhi. Putuskan dengan tenang dan tetap siap menanggung risiko harga: izin OJK bukan jaminan untung.";cls="ok"}
  else if(miss.length){t="Tahan dulu";m="Poin wajib belum terpenuhi: "+(miss.length==2?"uang dingin dan akad yang jelas":miss[0]==3?"uang dingin":"akad yang jelas")+". Selesaikan ini sebelum yang lain.";cls="bad"}
  else if(c>=n-2){t="Hampir siap";m="Lengkapi poin yang tersisa sebelum membeli."}
  else{t="Belum siap";m="Masih banyak yang belum jelas. Belajar dulu, beli belakangan."}
- var seg="";for(var k=0;k<n;k++)seg+="<i"+(k<c?' class="f"':"")+"></i>";
- var v=document.getElementById("verdict");v.className="verdict note sk "+cls;
+ var seg="";for(var k=0;k<n;k++)seg+="<i"+(k<c?' class="f" style="--k:'+k+'"':"")+"></i>";
+ var v=document.getElementById("verdict"),chg=t!==lastT;lastT=t;
+ v.className="verdict note sk "+cls;
  v.innerHTML='<div class="count">'+c+" DARI "+n+" POIN TERPENUHI</div><div class=\"meter\" aria-hidden=\"true\">"+seg+"</div><h3>"+t+"</h3><p>"+m+'</p><button type="button" class="tx" id="rst">Hapus semua centang</button>';
- document.getElementById("rst").onclick=function(){st.on={};save();renderCek()};
+ if(chg){void v.offsetWidth;v.classList.add("chg")}
+ document.getElementById("rst").onclick=function(){st.on={};save();updCek()};
 }
 function syncSeg(){document.querySelectorAll(".choice .tx").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.a===st.a)})}
-document.querySelectorAll(".choice .tx").forEach(function(b){b.onclick=function(){st.a=b.dataset.a;st.on[7]=false;save();syncSeg();renderCek()}});
+document.querySelectorAll(".choice .tx").forEach(function(b){b.onclick=function(){st.a=b.dataset.a;st.on[7]=false;save();syncSeg();buildCek()}});
 var flt="semua";
 function renderTips(){
  var h="",n=0;TIPS.forEach(function(t){if(flt!=="semua"&&t[0]!==flt)return;
@@ -327,7 +368,7 @@ document.getElementById("jebakan-list").innerHTML=TRAP.map(function(t){
 /* navigasi antar bagian */
 var VIEWS=["home","cek","tips","jebakan","dalil","istilah"],ORDER=["cek","tips","jebakan","dalil","istilah"],
 NAMES={home:"Beranda",cek:"Cek sebelum beli",tips:"Tips",jebakan:"Jebakan FOMO",dalil:"Dalil",istilah:"Istilah"},
-RM=document.documentElement.classList.contains("rm"),cur=null,tm=0;
+RM=document.documentElement.classList.contains("rm"),cur=null,tm=0,wipe=document.getElementById("wipe");
 ORDER.forEach(function(n,i){
  var nx=ORDER[(i+1)%ORDER.length],p=document.querySelector("#v-"+n+" .pager");
  p.innerHTML='<a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a><a class="tx" href="#'+nx+'">'+(i===ORDER.length-1?"Ulangi cek sebelum beli":"Berikutnya: "+NAMES[nx])+'<svg class="ic"><use href="#i-arr"/></svg></a>'});
@@ -344,11 +385,15 @@ function show(n){
   document.title=(n==="home"?"":NAMES[n]+" | ")+"Jeda Dulu: Investasi Sesuai Syariah";
   document.querySelectorAll("nav a").forEach(function(a){if(a.getAttribute("href")==="#"+n)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   var hh=nx.querySelector("h1");if(hh){hh.setAttribute("tabindex","-1");hh.focus({preventScroll:true})}
-  cur=nx}
- if(cur&&cur!==nx&&!RM){cur.classList.add("out");tm=setTimeout(function(){tm=0;go()},300)}else go()}
+  cur=nx;if(wipe.className==="wipe in")wipe.className="wipe out"}
+ if(cur&&cur!==nx&&!RM){cur.classList.add("out");wipe.className="wipe in";tm=setTimeout(function(){tm=0;go()},300)}else go()}
 function route(){var h=location.hash.slice(1);show(VIEWS.indexOf(h)>-1?h:"home")}
+var rc=document.querySelector(".rc"),mh=document.querySelector(".mihrab");
+if(!RM&&matchMedia("(hover:hover)").matches){
+ rc.addEventListener("pointermove",function(e){var b=rc.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;mh.style.transform="perspective(800px) rotateY("+(x*12).toFixed(1)+"deg) rotateX("+(-y*9).toFixed(1)+"deg)"});
+ rc.addEventListener("pointerleave",function(){mh.style.transform=""})}
 window.addEventListener("hashchange",route);
-syncSeg();renderCek();renderTips();route();
+syncSeg();buildCek();renderTips();route();
 </script>
 </body>
 </html>
