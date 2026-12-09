@@ -3,197 +3,257 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jeda Dulu: Panduan Investasi Saham dan Kripto Sesuai Syariah</title>
-<meta name="claude:search" content="Panduan interaktif bernuansa Islami tentang investasi saham dan kripto sesuai prinsip Islam untuk anak muda Indonesia. Isinya daftar periksa sebelum membeli dengan penilaian otomatis, tips syariah per jenis aset, jebakan FOMO, dalil, dan istilah. Berbasis karya tulis ilmiah mata kuliah Agama Islam. Mirip panduan investasi syariah atau cek halal sebelum investasi.">
-<script>if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className+=" js"</script>
+<title>Jeda Dulu: Investasi Saham dan Kripto Sesuai Syariah</title>
+<meta name="claude:search" content="Panduan interaktif bergaya papan tulis dengan nuansa Islam tentang investasi saham dan kripto sesuai syariah untuk anak muda. Ada layar awal lalu lima bagian yang dibuka satu per satu: daftar periksa sebelum membeli dengan penilaian otomatis, tips, jebakan FOMO, dalil, dan istilah. Mirip panduan investasi syariah atau cek halal sebelum investasi.">
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.className+=" rm"</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Patrick+Hand&family=JetBrains+Mono:wght@500;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F1F6F2;--surface:#FFFFFF;--ink:#0E2A22;--muted:#47594F;--em:#0F6B50;--em-soft:#DCEBE3;--line:#CBDDD2;--warn:#A9342B;--gold:#D4AF37;--gold-d:#8A6D12;--hero:#08382B;--mih:#0B4B3A;--hero-ink:#F3EFD9;--hero-muted:#B9D0C4;--hd:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;--bd:"Source Sans 3",Calibri,Arial,sans-serif;--ar:"Amiri","Traditional Arabic","Times New Roman",serif;
---star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1'%3E%3Crect x='14' y='14' width='28' height='28'/%3E%3Crect x='14' y='14' width='28' height='28' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='4'/%3E%3C/g%3E%3C/svg%3E");
+:root{--board:#FEFEFE;--paper:#FFFFFF;--ink:#2C2C2C;--muted:#4F5853;--dot:#D3D9D4;--em:#0F6B50;--on-em:#FFFFFF;--em-soft:#E1F0E8;--gold:#C9A227;--gold-d:#8A6D12;--blue:#1565C0;--red:#C62828;
+--n-yel:#FFF9C4;--n-grn:#DDEFD9;--n-blu:#D9E8F7;--n-org:#FFE3BE;--n-pnk:#FBE0DC;--ni:#2C2C2C;--nm:#44504A;
+--hand:"Architects Daughter","Segoe Print","Comic Sans MS",cursive;--hand2:"Patrick Hand","Architects Daughter",cursive;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--ar:"Amiri","Traditional Arabic","Times New Roman",serif;--spring:cubic-bezier(.34,1.56,.64,1);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1612;--surface:#12251E;--ink:#E6F0EA;--muted:#A3BBB0;--em:#56C9A6;--em-soft:#183A2F;--line:#24433A;--warn:#F08A80;--gold-d:#D4AF37;--hero:#052119;--mih:#0A3A2D}}
-:root[data-theme="dark"]{--bg:#0A1612;--surface:#12251E;--ink:#E6F0EA;--muted:#A3BBB0;--em:#56C9A6;--em-soft:#183A2F;--line:#24433A;--warn:#F08A80;--gold-d:#D4AF37;--hero:#052119;--mih:#0A3A2D}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--board:#2C2C2C;--paper:#383838;--ink:#F3F3EE;--muted:#BCC5BF;--dot:#454A46;--em:#5FD0AC;--on-em:#10241D;--em-soft:#27453C;--gold-d:#E0C25A;--blue:#8DBBF5;--red:#FF8A80}}
+:root[data-theme="dark"]{--board:#2C2C2C;--paper:#383838;--ink:#F3F3EE;--muted:#BCC5BF;--dot:#454A46;--em:#5FD0AC;--on-em:#10241D;--em-soft:#27453C;--gold-d:#E0C25A;--blue:#8DBBF5;--red:#FF8A80}
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--bd);-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
-h1,h2,h3{font-family:var(--hd);line-height:1.1;margin:0;letter-spacing:-.01em}
-a{color:var(--em)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;gap:1.25rem;height:3.6rem}
-.brand{display:flex;align-items:center;gap:.5rem;font:800 1.15rem var(--hd);color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand svg{width:1.5rem;height:1.5rem}
-nav{display:flex;align-items:center;gap:1.25rem;overflow-x:auto;margin-left:auto;scrollbar-width:none;white-space:nowrap}
-nav .main{background:var(--em);color:#fff;font-weight:700;padding:.5rem 1rem;border-radius:8px;text-decoration:none;font-size:.95rem}
-nav .tx{font-size:.95rem}
-.tx{background:none;border:0;padding:.2rem 0;font:600 1rem var(--bd);color:var(--muted);cursor:pointer;text-decoration:none;border-bottom:2px solid transparent}
-.tx:hover{color:var(--ink);border-bottom-color:var(--gold)}
-.tx[aria-pressed="true"],.tx[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--gold-d)}
-.hero{background:var(--hero);color:var(--hero-ink);padding:2.5rem 0 clamp(3rem,7vw,5rem);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:var(--star);background-size:56px;opacity:.07;pointer-events:none}
-.hero .wrap{position:relative;z-index:1}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 20px)}
-.bism{display:block;width:fit-content;max-width:100%;margin:0 auto 2.4rem;padding:.2rem 2rem .5rem;background:#041C15;border:1px solid rgba(212,175,55,.6);border-radius:999px;font:700 clamp(2.2rem,5.5vw,3.4rem)/1.8 var(--ar);color:#F6DC7A;text-align:center;direction:rtl}
-.hg{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center}
-.hero h1{font-size:clamp(2.3rem,6vw,4.2rem);font-weight:800;max-width:14ch;color:#fff}
-.hero p.lead{font-size:1.2rem;color:var(--hero-muted);max-width:46ch;margin:1.25rem 0 1.75rem}
-.cta{display:inline-block;padding:.95rem 1.8rem;border-radius:10px;background:var(--gold);color:#1A2A1F;font:800 1.1rem var(--bd);text-decoration:none;border:0;cursor:pointer}
-.cta:hover{filter:brightness(1.08)}
-.more{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1.4rem}
-.hero .tx{color:var(--hero-muted)}.hero .tx:hover{color:#fff}
-.mihrab{margin:0 auto;width:min(300px,100%);min-height:400px;border:3px solid var(--gold);border-radius:999px 999px 14px 14px;box-shadow:0 0 0 7px var(--hero),0 0 0 9px rgba(212,175,55,.55);background:var(--mih);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:1.6rem 1.6rem 2rem;text-align:center}
-.mihrab svg{width:3.2rem;height:3.2rem;margin-bottom:auto;margin-top:1.4rem}
-.mihrab blockquote{margin:1.2rem 0 0;font:700 1.4rem/1.5 var(--hd);color:#FFFFFF}
-.mihrab cite{display:block;margin-top:.8rem;font:600 1rem var(--bd);color:#F6DC7A;font-style:normal}
-section{padding:clamp(2.5rem,6vw,4.5rem) 0}
-.sec-h{max-width:60ch;margin-bottom:2rem}
-.sec-h h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800}
-.sec-h p{color:var(--muted);margin:.75rem 0 0}
-.sec-h h2::after{content:"";display:block;width:64px;height:4px;margin-top:.9rem;background:var(--gold)}
-.context{background:var(--em-soft);border-radius:14px;padding:1.25rem 1.5rem;margin-top:2.5rem;max-width:70ch}
-.context p{margin:0}
-.tool{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
-.choice{display:flex;gap:1.4rem;margin-bottom:1.1rem}
-.chk{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
-.chk label{display:grid;grid-template-columns:1.6rem 1fr;gap:.85rem;align-items:start;padding:.9rem 1rem;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;cursor:pointer;transition:border-color .15s,background .15s}
-.chk label:hover{border-color:var(--gold-d)}
-.chk input{width:1.35rem;height:1.35rem;margin:.15rem 0 0;accent-color:var(--em)}
-.chk label.on{background:var(--em-soft);border-color:var(--em)}
-.chk b{display:block;font-weight:600}
-.chk small{color:var(--muted);font-size:.9rem}
-.chk .req{font-size:.8rem;font-weight:700;color:var(--warn);margin-left:.4rem}
-.verdict{position:sticky;top:calc(env(safe-area-inset-top,0px) + 4.5rem);background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:1.5rem}
-.verdict.ok{border-color:var(--em)}.verdict.bad{border-color:var(--warn)}
-.meter{display:flex;gap:4px;margin:0 0 1.1rem}
-.meter i{flex:1;height:10px;border-radius:3px;background:var(--line);transition:background .2s}
-.meter i.f{background:var(--em)}.verdict.bad .meter i.f{background:var(--warn)}
-.verdict h3{font-size:1.9rem;font-weight:800}
-.verdict.bad h3{color:var(--warn)}.verdict.ok h3{color:var(--em)}
-.verdict p{margin:.6rem 0 0;color:var(--muted)}
-.verdict .count{font:700 .95rem var(--bd);color:var(--muted);margin-bottom:.4rem}
-.verdict .tx{margin-top:1rem;color:var(--em)}
-.lain{background:var(--surface);border-top:1px solid var(--line)}
-.tabs{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin-bottom:2rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
-.tabs .tx{font-size:1.15rem}
-.panel>p.intro{color:var(--muted);max-width:60ch;margin:0 0 1.25rem}
-.filters{display:flex;gap:1.2rem;margin-bottom:1.5rem}
-.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:0 2.5rem}
-.tip{padding:1.25rem 0;border-top:1px solid var(--line)}
-.tip h3{font-size:1.25rem;font-weight:700;margin:.5rem 0 .4rem}
-.tip p{margin:0;color:var(--muted)}
-.tip .d{display:block;margin-top:.6rem;font-size:.92rem;color:var(--em);font-weight:600}
-.k{display:inline-block;font:700 .8rem var(--bd);padding:.15rem .6rem;border-radius:6px;background:var(--em-soft);color:var(--em)}
-.k.saham{background:#E8EEF8;color:#1F4A8A}.k.kripto{background:#F6EBD3;color:#7A5300}
-:root[data-theme="dark"] .k.saham{background:#1B2C47;color:#9DBDF0}:root[data-theme="dark"] .k.kripto{background:#3C2F10;color:#E8C777}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .k.saham{background:#1B2C47;color:#9DBDF0}:root:not([data-theme="light"]) .k.kripto{background:#3C2F10;color:#E8C777}}
-details{border-top:1px solid var(--line)}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:1.1rem 0;font:700 1.2rem var(--hd);display:flex;justify-content:space-between;gap:1rem;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:1.6rem;color:var(--gold-d);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details .in{padding:0 0 1.3rem;display:grid;gap:.7rem;max-width:62ch}
-details .in p{margin:0}details .in b{color:var(--em)}
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
-.quotes figure{margin:0;padding:1.4rem;background:var(--bg);border:1.5px solid var(--line);border-top:4px solid var(--gold);border-radius:6px 6px 14px 14px}
-.quotes blockquote{margin:0 0 .8rem;font:600 1.12rem/1.45 var(--hd)}
-.quotes figcaption{color:var(--em);font-weight:700;font-size:.95rem}
-.quotes p{margin:.5rem 0 0;font-size:.95rem;color:var(--muted)}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 2.5rem;margin:0}
-dl div{padding:1rem 0;border-top:1px solid var(--line)}
-dt{font:700 1.15rem var(--hd)}dd{margin:.25rem 0 0;color:var(--muted)}
-footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2rem;font-size:.95rem}
-footer p{margin:0 0 .75rem;max-width:75ch}
-@media (max-width:820px){.hg,.tool{grid-template-columns:1fr}.mihrab{margin-top:1rem}.verdict{position:static}.brand span{display:none}nav{margin-left:0}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.pop,.panel{animation:none!important}}
-.progress{position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;z-index:40}
-header.top{transition:box-shadow .3s}header.top.sc{box-shadow:0 8px 24px rgba(0,0,0,.14)}
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
-.js .rv.in{opacity:1;transform:none}
-@keyframes pop{from{opacity:0;transform:translateY(14px)}}
-.pop{animation:pop .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*50ms)}
-.panel:not([hidden]){animation:pop .5s cubic-bezier(.2,.7,.2,1) both}
-.cta,.tx,.chk label,.quotes figure{transition:transform .2s,filter .2s,border-color .2s,color .2s}
-.cta:hover{transform:translateY(-2px)}.quotes figure:hover{transform:translateY(-3px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 5rem)}
+body{margin:0;background:var(--board) radial-gradient(var(--dot) 1.3px,transparent 1.5px) 0 0/26px 26px;color:var(--ink);font:400 1.0625rem/1.6 var(--hand);-webkit-font-smoothing:antialiased;min-height:100dvh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--board);z-index:150}
+h1,h2,h3{font-family:var(--hand);margin:0;line-height:1.15}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1280px;margin:0 auto;padding:0 1.5rem}
+svg.ic{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:100;background:var(--board);border-bottom:1.5px solid var(--ink)}
+header.top .wrap{display:flex;align-items:center;gap:1.5rem;min-height:3.75rem}
+.brand{display:flex;align-items:center;gap:.55rem;font:700 1.35rem var(--hand);color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand svg{width:1.7rem;height:1.7rem;stroke:var(--gold-d)}
+nav{display:flex;align-items:center;gap:1.4rem;margin-left:auto;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:.3rem .2rem}
+body[data-view="home"] nav{display:none}
+nav .btn{padding:.45rem .95rem;font-size:1rem}
+/* tulisan interaktif */
+.tx{position:relative;background:none;border:0;padding:.1rem 0;font:400 1.05rem var(--hand);color:var(--muted);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.tx::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;border-radius:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--spring)}
+.tx:hover,.tx[aria-current="page"],.tx[aria-pressed="true"]{color:var(--ink)}
+.tx:hover::after,.tx[aria-current="page"]::after,.tx[aria-pressed="true"]::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:12px 22px;border-radius:.5rem;border:2px solid var(--ink);background:var(--em);color:var(--on-em);font:700 1.1rem var(--hand);text-decoration:none;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .2s var(--spring),box-shadow .2s,filter .2s}
+.btn:hover{filter:brightness(.92);transform:translate(-1px,-2px) scale(1.03);box-shadow:5px 6px 0 var(--ink)}
+.btn:active{transform:translateY(1px);box-shadow:1px 1px 0 var(--ink)}
+nav .btn[aria-current="page"]{background:var(--gold);color:#2C2C2C}
+/* tampilan */
+.view{padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,6vw,5rem)}
+.view[hidden]{display:none}
+.view.on{animation:vin .3s ease-out backwards}
+.view.out{opacity:0;transform:translateX(-28px);transition:opacity .3s ease-in,transform .3s ease-in}
+@keyframes vin{from{opacity:0;transform:translateX(28px)}}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+.view.on .st>*{animation:pop .54s ease-out backwards;animation-delay:calc(var(--i,0)*120ms)}
+/* garis tangan */
+.sk{position:relative}
+.sk::before{content:"";position:absolute;inset:0;border:2px solid var(--bc,var(--ink));border-radius:10px;filter:url(#rough);pointer-events:none}
+.paper{background:var(--paper);border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.note{background:var(--n-yel);color:var(--ni);border-radius:4px;box-shadow:2px 5px 12px rgba(0,0,0,.2);rotate:var(--r,-1deg);transition:transform .25s var(--spring),box-shadow .25s}
+.note:hover{transform:scale(1.03);box-shadow:4px 9px 18px rgba(0,0,0,.25)}
+.note a{color:#0D47A1}
+.k-umum{background:var(--n-yel)}.k-saham{background:var(--n-blu)}.k-kripto{background:var(--n-org)}
+/* beranda */
+.hg{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.bism{display:block;width:fit-content;max-width:100%;margin:0 0 2rem;padding:.1rem 2rem .5rem;background:#041C15;border:2px solid #C9A227;border-radius:999px;font:700 clamp(2.2rem,5vw,3.2rem)/1.8 var(--ar);color:#F6DC7A;text-align:center;direction:rtl}
+.hero h1{font:700 clamp(2.5rem,5.4vw,4rem)/1.1 var(--hand);max-width:15ch}
+.hl{position:relative;isolation:isolate;white-space:nowrap}
+.hl::after{content:"";position:absolute;left:-.1em;right:-.1em;bottom:.04em;height:.42em;background:#FFE680;opacity:.85;z-index:-1;transform:scaleX(1);transform-origin:left;transform-box:border-box}
+:root[data-theme="dark"] .hl::after{background:#6B5A12}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hl::after{background:#6B5A12}}
+.view.on .hl::after{animation:draw .8s .5s ease-out backwards}
+@keyframes draw{from{transform:scaleX(0)}}
+.lead{font-size:1.25rem;color:var(--muted);max-width:44ch;margin:1.25rem 0 0}
+.act{margin:1.8rem 0 0;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.conn{width:110px;height:64px;stroke:var(--gold-d);fill:none;stroke-width:2.5;stroke-linecap:round;filter:url(#rough)}
+.sec{list-style:none;margin:.4rem 0 0;padding:0;display:grid;gap:1rem}
+.sec a.tx{font-size:1.3rem;color:var(--ink)}
+.sec a.tx svg{transition:transform .3s var(--spring)}
+.sec a.tx:hover svg{transform:translateX(5px)}
+.sec span{display:block;color:var(--muted);font-size:.98rem}
+.rc{width:min(320px,100%);justify-self:end}
+.mihrab{min-height:420px;border:3px solid var(--gold);border-radius:999px 999px 14px 14px;box-shadow:0 0 0 6px var(--board),0 0 0 8px var(--gold);background:#0B4B3A;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:1.6rem 1.6rem 2.2rem;text-align:center;margin:0 8px}
+.mihrab svg{width:3.4rem;height:3.4rem;margin:1.2rem 0 auto;stroke:#F6DC7A;stroke-width:2}
+.mihrab blockquote{margin:1.2rem 0 0;font:700 1.4rem/1.5 var(--hand);color:#fff}
+.mihrab cite{display:block;margin-top:.9rem;font:700 .95rem var(--mono);color:#F6DC7A;font-style:normal}
+.rc .note{margin-top:2.4rem;padding:1.2rem 1.4rem;--r:2deg}
+.rc .note b{display:block;font:700 2.4rem/1.1 var(--hand);color:#1B5E20}
+/* bagian */
+.vt{margin-bottom:1.5rem}
+.vh{font:700 clamp(2.25rem,5vw,3.4rem)/1.1 var(--hand)}
+.intro{font-size:1.35rem;max-width:56ch;margin:.6rem 0 2rem;color:var(--ink)}
+.vh+.intro{color:var(--muted);font-size:1.15rem}
+.tool{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.choice{display:flex;gap:1.6rem;margin-bottom:1.2rem}
+.choice .tx{font-size:1.25rem}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.chk label{display:grid;grid-template-columns:1.6rem 1fr;gap:.9rem;align-items:start;padding:.95rem 1.1rem;cursor:pointer;transition:transform .25s var(--spring),background .2s}
+.chk label:hover{transform:scale(1.02)}
+.chk label.on{background:var(--em-soft);--bc:var(--em)}
+.chk input{width:1.4rem;height:1.4rem;margin:.1rem 0 0;accent-color:var(--em)}
+.chk b{display:block;font-weight:400}
+.chk small{display:block;margin-top:.15rem;color:var(--muted);font:500 .8rem var(--mono)}
+.chk .req{margin-left:.5rem;font:700 .75rem var(--mono);color:var(--red)}
+.verdict{position:sticky;top:calc(env(safe-area-inset-top,0px) + 5rem);padding:1.6rem 1.5rem;--r:-1.5deg}
+.verdict.ok{background:var(--n-grn)}.verdict.bad{background:var(--n-pnk)}
+.meter{display:flex;gap:4px;margin:.6rem 0 1.1rem}
+.meter i{flex:1;height:12px;border:1.5px solid #2C2C2C;border-radius:3px;background:rgba(255,255,255,.7);transition:background .2s}
+.meter i.f{background:#0F6B50}.verdict.bad .meter i.f{background:#C62828}
+.verdict .count{font:700 .85rem var(--mono);color:var(--nm)}
+.verdict h3{font:700 2rem/1.1 var(--hand)}
+.verdict.ok h3{color:#1B5E20}.verdict.bad h3{color:#B3261E}
+.verdict p{margin:.6rem 0 0;color:var(--nm)}
+.verdict .tx{margin-top:1.1rem;color:#0D47A1}
+.filters{display:flex;gap:1.6rem;margin:0 0 1.8rem}
+.filters .tx{font-size:1.2rem}
+.asym{display:grid;grid-template-columns:repeat(12,1fr);gap:1.6rem}
+.asym>:nth-child(4n+1){grid-column:span 7}.asym>:nth-child(4n+2),.asym>:nth-child(4n+3){grid-column:span 5}.asym>:nth-child(4n+4){grid-column:span 7}
+.asym>:nth-child(odd){--r:-.8deg}.asym>:nth-child(even){--r:.9deg}
+.tip{padding:1.3rem 1.5rem 1.4rem}
+.tip .kd{font:700 .8rem var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#1B4F8A}
+.tip.k-kripto .kd{color:#8A4B00}.tip.k-umum .kd{color:#0F5D45}
+.tip h3{font:700 1.4rem/1.2 var(--hand);margin:.4rem 0 .5rem}
+.tip p{margin:0}
+.tip .pr{display:block;margin-top:.8rem;font:500 .8rem/1.5 var(--mono);color:var(--nm)}
+.traps{display:grid;gap:2rem;max-width:820px}
+.traps details{position:relative;padding:0 1.4rem}
+.traps details+details::before{content:"";position:absolute;left:2.2rem;top:-2rem;height:2rem;border-left:2.5px dashed var(--gold-d)}
+.traps summary{list-style:none;cursor:pointer;padding:1.1rem 0;font:700 1.3rem var(--hand);display:flex;align-items:center;gap:.9rem}
+.traps summary::-webkit-details-marker{display:none}
+.traps summary svg{width:1.6rem;height:1.6rem;stroke:var(--gold-d)}
+.traps summary::after{content:"";margin-left:auto;width:.7rem;height:.7rem;border:solid var(--ink);border-width:0 2.5px 2.5px 0;rotate:45deg;transition:rotate .3s var(--spring)}
+.traps details[open] summary::after{rotate:225deg}
+.traps .in{padding:0 0 1.4rem 2.5rem;display:grid;gap:.7rem}
+.traps .in p{margin:0}.traps .in b{color:var(--em)}
+.quotes figure{margin:0;padding:1.5rem 1.6rem}
+.quotes blockquote{margin:0 0 .9rem;font:700 1.3rem/1.45 var(--hand)}
+.quotes figcaption{font:700 .85rem var(--mono);color:#0F5D45}
+.quotes p{margin:.5rem 0 0;color:var(--nm)}
+.quotes figure:nth-child(1){background:var(--n-yel)}.quotes figure:nth-child(2){background:var(--n-grn)}.quotes figure:nth-child(3){background:var(--n-blu)}.quotes figure:nth-child(4){background:var(--n-org)}
+.fatwa{margin-top:2.2rem;padding:1.3rem 1.5rem;max-width:860px}
+.fatwa p{margin:0}
+.terms{display:flex;flex-wrap:wrap;gap:1.4rem}
+.terms div{flex:1 1 var(--w,240px);padding:1.2rem 1.4rem 1.3rem}
+.terms div:nth-child(5n+1){--w:290px;background:var(--n-yel)}.terms div:nth-child(5n+2){--w:210px;background:var(--n-grn);--r:1.2deg}.terms div:nth-child(5n+3){--w:330px;background:var(--n-blu);--r:-.6deg}.terms div:nth-child(5n+4){--w:240px;background:var(--n-pnk);--r:1deg}.terms div:nth-child(5n){--w:280px;background:var(--n-org);--r:-1.2deg}
+.terms dt{font:700 1.3rem var(--hand)}
+.terms dd{margin:.3rem 0 0;color:var(--nm)}
+.pager{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:3.5rem;padding-top:1.5rem;border-top:2px dashed var(--dot)}
+.pager .tx{font-size:1.2rem;color:var(--ink)}
+.foot{padding:1.2rem 0 2.5rem;color:var(--muted);font-size:.92rem;text-align:center}
+.foot p{margin:0 auto;max-width:70ch}
+@media (max-width:767px){.hg,.tool{grid-template-columns:1fr}.rc{justify-self:center}.asym{grid-template-columns:1fr}.asym>*{grid-column:1/-1!important}.verdict{position:static}.brand span{display:none}.act .conn{display:none}nav{margin-left:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.rm *{animation:none!important;transition:none!important}
 </style>
 </head>
-<body>
-<div class="progress" id="pg" aria-hidden="true"></div>
-<header class="top"><div class="wrap">
-<a class="brand" href="#atas"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="#D4AF37" stroke-width="2.5"><rect x="12" y="12" width="32" height="32"/><rect x="12" y="12" width="32" height="32" transform="rotate(45 28 28)"/></g></svg><span>Jeda Dulu</span></a>
-<nav aria-label="Navigasi utama"><a class="main" href="#cek">Cek sebelum beli</a><a class="tx" href="#tips">Tips</a><a class="tx" href="#jebakan">Jebakan FOMO</a><a class="tx" href="#dalil">Dalil</a><a class="tx" href="#istilah">Istilah</a></nav>
-</div></header>
-<main id="atas">
-<div class="hero"><div class="wrap">
-<p class="bism" lang="ar" aria-label="Bismillahirrahmanirrahim">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-<div class="hg">
-<div>
-<h1>Takut ketinggalan bukan alasan untuk membeli.</h1>
-<p class="lead">Panduan investasi saham dan kripto sesuai prinsip Islam untuk anak muda, disusun dari penelitian tentang FOMO di media sosial.</p>
-<a class="cta" href="#cek">Cek sebelum beli</a>
-<div class="more"><a class="tx" href="#tips">Tips</a><a class="tx" href="#jebakan">Jebakan FOMO</a><a class="tx" href="#dalil">Dalil</a><a class="tx" href="#istilah">Istilah</a></div>
-</div>
-<figure class="mihrab" style="margin:0 auto"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="#D4AF37" stroke-width="2"><rect x="12" y="12" width="32" height="32"/><rect x="12" y="12" width="32" height="32" transform="rotate(45 28 28)"/></g></svg><blockquote>Sikap hati-hati berasal dari Allah, tergesa-gesa berasal dari setan.<cite>HR. Al-Baihaqi</cite></blockquote></figure>
-</div></div></div>
+<body data-view="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter>
+<symbol id="i-star" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/></symbol>
+<symbol id="i-cek" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 14l2 2 4-4"/></symbol>
+<symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+</svg>
 
-<section id="cek"><div class="wrap">
-<div class="sec-h"><h2>Cek sebelum beli</h2><p>Jawab jujur untuk satu aset yang sedang kamu incar. Tujuh pertanyaan umum ditambah satu pertanyaan khusus jenis aset. Centangan tersimpan di perangkatmu.</p></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home"><svg class="ic"><use href="#i-star"/></svg><span>Jeda Dulu</span></a>
+<nav aria-label="Navigasi bagian"><a class="btn" href="#cek">Cek sebelum beli</a><a class="tx" href="#tips">Tips</a><a class="tx" href="#jebakan">Jebakan FOMO</a><a class="tx" href="#dalil">Dalil</a><a class="tx" href="#istilah">Istilah</a></nav>
+</div></header>
+
+<main>
+<section class="view hero" id="v-home"><div class="wrap">
+<div class="hg">
+<div class="st">
+<p class="bism" lang="ar" aria-label="Bismillahirrahmanirrahim">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<h1>Takut <span class="hl">ketinggalan</span> bukan alasan untuk membeli.</h1>
+<p class="lead">Panduan investasi saham dan kripto sesuai prinsip Islam untuk anak muda. Mulai dari satu langkah: cek dulu sebelum beli.</p>
+<div class="act"><a class="btn" href="#cek"><svg class="ic"><use href="#i-cek"/></svg>Cek sebelum beli</a>
+<svg class="conn" viewBox="0 0 110 64" aria-hidden="true"><path d="M6 8C40 4 78 14 88 52M76 42l12 12 10-14"/></svg></div>
+<ul class="sec">
+<li><a class="tx" href="#tips">Tips untuk saham dan kripto<svg class="ic"><use href="#i-arr"/></svg></a><span>Pegangan praktis beserta prinsip syariahnya</span></li>
+<li><a class="tx" href="#jebakan">Jebakan FOMO yang sering muncul<svg class="ic"><use href="#i-arr"/></svg></a><span>Pola dari video TikTok dan Instagram, dan cara menyikapinya</span></li>
+<li><a class="tx" href="#dalil">Dalil dari Al-Qur’an dan hadis<svg class="ic"><use href="#i-arr"/></svg></a><span>Empat pegangan dan ringkasan fatwa MUI</span></li>
+<li><a class="tx" href="#istilah">Istilah yang perlu kamu tahu<svg class="ic"><use href="#i-arr"/></svg></a><span>Maisir, gharar, najasy, dan kawan-kawannya</span></li>
+</ul>
+</div>
+<div class="rc st">
+<figure class="mihrab" style="margin:0 8px"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><blockquote>Sikap hati-hati berasal dari Allah, tergesa-gesa berasal dari setan.<cite>HR. Al-Baihaqi</cite></blockquote></figure>
+<div class="note sk"><b>55,25%</b>investor pasar modal berusia 30 tahun ke bawah (KSEI, dikutip Katadata, Agustus 2026). OJK berulang kali mengingatkan banyak yang masuk hanya karena ikut-ikutan.</div>
+</div>
+</div>
+</div></section>
+
+<section class="view" id="v-cek" hidden><div class="wrap">
+<div class="vt"><a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a></div>
+<h1 class="vh">Cek sebelum beli</h1>
+<p class="intro">Jawab jujur untuk satu aset yang sedang kamu incar. Tujuh pertanyaan umum ditambah satu pertanyaan khusus jenis aset. Centangan tersimpan di perangkatmu.</p>
 <div class="tool">
 <div>
 <div class="choice" role="group" aria-label="Jenis aset"><button type="button" class="tx" data-a="saham" aria-pressed="true">Saham</button><button type="button" class="tx" data-a="kripto" aria-pressed="false">Kripto</button></div>
-<ul class="chk" id="chk"></ul>
+<ul class="chk st" id="chk"></ul>
 </div>
-<aside class="verdict" id="verdict" aria-live="polite"></aside>
+<aside class="verdict note sk" id="verdict" aria-live="polite"></aside>
 </div>
-<div class="context"><p>Latar belakangnya: sekitar 55,25% investor pasar modal berusia 30 tahun ke bawah (KSEI, dikutip Katadata, Agustus 2026), dan OJK berulang kali mengingatkan bahwa banyak anak muda masuk pasar hanya karena ikut-ikutan.</p></div>
+<div class="pager"></div>
 </div></section>
 
-<section class="lain" id="lainnya" aria-label="Materi lainnya"><div class="wrap">
-<div class="tabs" role="tablist" aria-label="Materi lainnya">
-<button type="button" class="tx" role="tab" id="t-tips" aria-controls="p-tips" aria-selected="true" data-t="tips">Tips</button>
-<button type="button" class="tx" role="tab" id="t-jebakan" aria-controls="p-jebakan" aria-selected="false" data-t="jebakan">Jebakan FOMO</button>
-<button type="button" class="tx" role="tab" id="t-dalil" aria-controls="p-dalil" aria-selected="false" data-t="dalil">Dalil</button>
-<button type="button" class="tx" role="tab" id="t-istilah" aria-controls="p-istilah" aria-selected="false" data-t="istilah">Istilah</button>
-</div>
-<div class="panel" id="p-tips" role="tabpanel" aria-labelledby="t-tips">
+<section class="view" id="v-tips" hidden><div class="wrap">
+<div class="vt"><a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a></div>
+<h1 class="sr">Tips</h1>
 <p class="intro">Islam tidak melarang investasi, tetapi membatasinya. Setiap tips menyertakan prinsip yang mendasarinya.</p>
 <div class="filters" role="group" aria-label="Filter tips"><button type="button" class="tx" data-f="semua" aria-pressed="true">Semua</button><button type="button" class="tx" data-f="umum" aria-pressed="false">Umum</button><button type="button" class="tx" data-f="saham" aria-pressed="false">Saham</button><button type="button" class="tx" data-f="kripto" aria-pressed="false">Kripto</button></div>
-<div class="tips" id="tips-list"></div>
-</div>
-<div class="panel" id="p-jebakan" role="tabpanel" aria-labelledby="t-jebakan" hidden>
-<p class="intro">Dari 14 video TikTok dan Instagram yang dianalisis, lima pola ini paling sering muncul. Ketuk untuk melihat mengapa bermasalah dan apa yang bisa dilakukan.</p>
-<div id="jebakan-list"></div>
-</div>
-<div class="panel" id="p-dalil" role="tabpanel" aria-labelledby="t-dalil" hidden>
+<div class="asym" id="tips-list"></div>
+<div class="pager"></div>
+</div></section>
+
+<section class="view" id="v-jebakan" hidden><div class="wrap">
+<div class="vt"><a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a></div>
+<h1 class="sr">Jebakan FOMO</h1>
+<p class="intro">Dari 14 video TikTok dan Instagram yang dianalisis, lima pola ini paling sering muncul. Ketuk satu untuk melihat mengapa bermasalah dan apa yang bisa dilakukan.</p>
+<div class="traps st" id="jebakan-list"></div>
+<div class="pager"></div>
+</div></section>
+
+<section class="view" id="v-dalil" hidden><div class="wrap">
+<div class="vt"><a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a></div>
+<h1 class="sr">Dalil</h1>
 <p class="intro">Terjemahan dikutip dari KTI. Penilaian hukum untuk transaksi tertentu tetap memerlukan kajian ulama.</p>
-<div class="quotes">
-<figure><blockquote>“Dan janganlah kamu mengikuti sesuatu yang tidak kamu ketahui.”</blockquote><figcaption>QS. Al-Isra’ (17): 36</figcaption><p>Dasar tabayyun: pahami objek, risiko, dan kehalalannya sebelum membeli.</p></figure>
-<figure><blockquote>“Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali dalam perniagaan atas dasar suka sama suka.”</blockquote><figcaption>QS. An-Nisa’ (4): 29</figcaption><p>Kerelaan harus lahir dari informasi yang benar, bukan janji untung pasti.</p></figure>
-<figure><blockquote>“Hendaklah setiap orang memperhatikan apa yang telah diperbuatnya untuk hari esok.”</blockquote><figcaption>QS. Al-Hasyr (59): 18</figcaption><p>Dasar perencanaan: tujuan, jangka waktu, dan manajemen risiko.</p></figure>
-<figure><blockquote>“Tidak boleh membahayakan diri sendiri dan tidak boleh membahayakan orang lain.”</blockquote><figcaption>HR. Ibnu Majah No. 2340</figcaption><p>Dasar menjaga harta: jangan berspekulasi dengan uang kebutuhan atau pinjaman.</p></figure>
+<div class="quotes asym st">
+<figure class="note sk"><blockquote>“Dan janganlah kamu mengikuti sesuatu yang tidak kamu ketahui.”</blockquote><figcaption>QS. Al-Isra’ (17): 36</figcaption><p>Dasar tabayyun: pahami objek, risiko, dan kehalalannya sebelum membeli.</p></figure>
+<figure class="note sk"><blockquote>“Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali dalam perniagaan atas dasar suka sama suka.”</blockquote><figcaption>QS. An-Nisa’ (4): 29</figcaption><p>Kerelaan harus lahir dari informasi yang benar, bukan janji untung pasti.</p></figure>
+<figure class="note sk"><blockquote>“Hendaklah setiap orang memperhatikan apa yang telah diperbuatnya untuk hari esok.”</blockquote><figcaption>QS. Al-Hasyr (59): 18</figcaption><p>Dasar perencanaan: tujuan, jangka waktu, dan manajemen risiko.</p></figure>
+<figure class="note sk"><blockquote>“Tidak boleh membahayakan diri sendiri dan tidak boleh membahayakan orang lain.”</blockquote><figcaption>HR. Ibnu Majah No. 2340</figcaption><p>Dasar menjaga harta: jangan berspekulasi dengan uang kebutuhan atau pinjaman.</p></figure>
 </div>
-<div class="context" style="margin-top:2rem"><p><b>Fatwa MUI (Ijtima Ulama 2021):</b> kripto sebagai mata uang haram. Kripto sebagai aset sah jika memenuhi syarat sil’ah, punya aset dasar, dan bermanfaat jelas. Untuk saham, rujuk pedoman prinsip syariah di pasar modal dari DSN-MUI.</p></div>
-</div>
-<div class="panel" id="p-istilah" role="tabpanel" aria-labelledby="t-istilah" hidden>
-<dl>
-<div><dt>Maisir</dt><dd>Untung-untungan murni. Beli karena ramai tanpa analisis mendekati maisir.</dd></div>
-<div><dt>Gharar</dt><dd>Ketidakjelasan objek atau mekanisme. Gharar berat membatalkan akad; risiko usaha yang wajar tidak dilarang.</dd></div>
-<div><dt>Najasy</dt><dd>Merekayasa permintaan agar harga naik, mirip pola pump and dump.</dd></div>
-<div><dt>Riba</dt><dd>Tambahan yang dipersyaratkan pada utang. Karena itu jangan berinvestasi dengan pinjaman berbunga.</dd></div>
-<div><dt>Sil’ah</dt><dd>Syarat bahwa aset benar-benar ada, bernilai, dan dapat diperjualbelikan menurut fatwa MUI.</dd></div>
-<div><dt>Uang dingin</dt><dd>Dana yang tidak mengganggu kebutuhan pokok dan siap menanggung risiko rugi.</dd></div>
-<div><dt>Tabayyun</dt><dd>Memeriksa kebenaran informasi sebelum bertindak.</dd></div>
-<div><dt>Herding</dt><dd>Meniru keputusan mayoritas dan menganggap angka suka sebagai bukti aman.</dd></div>
-<div><dt>DYOR</dt><dd>Do your own research: riset mandiri sebelum membeli.</dd></div>
+<div class="fatwa paper sk"><p><b>Fatwa MUI (Ijtima Ulama 2021):</b> kripto sebagai mata uang haram. Kripto sebagai aset sah jika memenuhi syarat sil’ah, punya aset dasar, dan bermanfaat jelas. Untuk saham, rujuk pedoman prinsip syariah di pasar modal dari DSN-MUI.</p></div>
+<div class="pager"></div>
+</div></section>
+
+<section class="view" id="v-istilah" hidden><div class="wrap">
+<div class="vt"><a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a></div>
+<h1 class="sr">Istilah</h1>
+<p class="intro">Istilah yang sering muncul dalam pembahasan investasi syariah.</p>
+<dl class="terms st">
+<div class="note sk"><dt>Maisir</dt><dd>Untung-untungan murni. Beli karena ramai tanpa analisis mendekati maisir.</dd></div>
+<div class="note sk"><dt>Gharar</dt><dd>Ketidakjelasan objek atau mekanisme. Gharar berat membatalkan akad; risiko usaha yang wajar tidak dilarang.</dd></div>
+<div class="note sk"><dt>Najasy</dt><dd>Merekayasa permintaan agar harga naik, mirip pola pump and dump.</dd></div>
+<div class="note sk"><dt>Riba</dt><dd>Tambahan yang dipersyaratkan pada utang. Karena itu jangan berinvestasi dengan pinjaman berbunga.</dd></div>
+<div class="note sk"><dt>Sil’ah</dt><dd>Syarat bahwa aset benar-benar ada, bernilai, dan dapat diperjualbelikan menurut fatwa MUI.</dd></div>
+<div class="note sk"><dt>Uang dingin</dt><dd>Dana yang tidak mengganggu kebutuhan pokok dan siap menanggung risiko rugi.</dd></div>
+<div class="note sk"><dt>Tabayyun</dt><dd>Memeriksa kebenaran informasi sebelum bertindak.</dd></div>
+<div class="note sk"><dt>Herding</dt><dd>Meniru keputusan mayoritas dan menganggap angka suka sebagai bukti aman.</dd></div>
+<div class="note sk"><dt>DYOR</dt><dd>Do your own research: riset mandiri sebelum membeli.</dd></div>
 </dl>
-</div>
+<div class="pager"></div>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Situs ini bukan fatwa atau nasihat keuangan. Untuk keputusan khusus, konsultasikan dengan ulama atau lembaga keuangan syariah dan periksa izin di OJK.</p></div></footer>
+<footer class="foot"><div class="wrap"><p>Situs ini bukan fatwa atau nasihat keuangan. Untuk keputusan khusus, konsultasikan dengan ulama atau lembaga keuangan syariah dan periksa izin di OJK.</p></div></footer>
+
 <script>
 var CHK=[
 ["Saya paham apa yang saya beli dan bagaimana aset ini menghasilkan nilai.","Ilmu, QS. Al-Isra’: 36"],
@@ -227,6 +287,7 @@ var TRAP=[
 ["Influencer memamerkan keuntungan","Kerugian jarang ditampilkan, dan promosi bisa dibayar atau pembuatnya sudah memegang asetnya. Pola yang menyerupai najasy.","Lakukan tabayyun: tanyakan hubungan kepentingan dan cari sumber netral."],
 ["Suka dan komentar yang banyak","Interaksi tinggi dibaca sebagai bukti banyak orang sudah ikut (herding). Dalam data, video janji cuan meraih puluhan ribu suka, peringatan scam hanya ratusan.","Angka interaksi bukan bukti kualitas. Nilai aset dari kinerja dan kejelasan akadnya."],
 ["Sudah rugi, lalu menambah posisi","Kerugian terasa lebih berat daripada untung setara, sehingga orang bertahan atau menambah modal untuk menutup rugi.","Tetapkan batas rugi sebelum membeli dan patuhi. Jangan menambah modal dengan utang."]];
+
 var st={a:"saham",on:{}};
 try{var sv=JSON.parse(localStorage.getItem("cek-syariah")||"{}");if(sv.a)st.a=sv.a;if(sv.on)st.on=sv.on}catch(e){}
 function save(){try{localStorage.setItem("cek-syariah",JSON.stringify(st))}catch(e){}}
@@ -235,12 +296,10 @@ function renderCek(){
  var its=items(),ul=document.getElementById("chk");ul.innerHTML="";
  its.forEach(function(it,i){
   var li=document.createElement("li"),lb=document.createElement("label"),inp=document.createElement("input");
-  inp.type="checkbox";inp.checked=!!st.on[i];if(st.on[i])lb.className="on";
+  lb.className="paper sk"+(st.on[i]?" on":"");inp.type="checkbox";inp.checked=!!st.on[i];
   inp.onchange=function(){st.on[i]=inp.checked;save();renderCek();document.getElementById("chk").querySelectorAll("input")[i].focus()};
-  var d=document.createElement("div");
-  d.innerHTML="<b></b><small></small>";d.firstChild.textContent=it[0];
-  d.lastChild.textContent="Prinsip: "+it[1];
-  if(it[2]){var r=document.createElement("span");r.className="req";r.textContent="Wajib";d.firstChild.appendChild(r)}
+  var d=document.createElement("div");d.innerHTML="<b></b><small></small>";d.firstChild.textContent=it[0];d.lastChild.textContent="Prinsip: "+it[1];
+  if(it[2]){var r=document.createElement("span");r.className="req";r.textContent="WAJIB";d.firstChild.appendChild(r)}
   lb.appendChild(inp);lb.appendChild(d);li.appendChild(lb);ul.appendChild(li)});
  var n=its.length,c=0;its.forEach(function(_,i){if(st.on[i])c++});
  var miss=[3,5].filter(function(i){return !st.on[i]});
@@ -250,36 +309,46 @@ function renderCek(){
  else if(c>=n-2){t="Hampir siap";m="Lengkapi poin yang tersisa sebelum membeli."}
  else{t="Belum siap";m="Masih banyak yang belum jelas. Belajar dulu, beli belakangan."}
  var seg="";for(var k=0;k<n;k++)seg+="<i"+(k<c?' class="f"':"")+"></i>";
- var v=document.getElementById("verdict");v.className="verdict "+cls;
- v.innerHTML='<div class="count">'+c+" dari "+n+" poin terpenuhi</div><div class=\"meter\" aria-hidden=\"true\">"+seg+"</div><h3>"+t+"</h3><p>"+m+'</p><button type="button" class="tx" id="rst">Hapus semua centang</button>';
+ var v=document.getElementById("verdict");v.className="verdict note sk "+cls;
+ v.innerHTML='<div class="count">'+c+" DARI "+n+" POIN TERPENUHI</div><div class=\"meter\" aria-hidden=\"true\">"+seg+"</div><h3>"+t+"</h3><p>"+m+'</p><button type="button" class="tx" id="rst">Hapus semua centang</button>';
  document.getElementById("rst").onclick=function(){st.on={};save();renderCek()};
 }
 function syncSeg(){document.querySelectorAll(".choice .tx").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.a===st.a)})}
-document.querySelectorAll(".choice .tx").forEach(function(b){
- b.onclick=function(){st.a=b.dataset.a;st.on[7]=false;save();syncSeg();renderCek()}});
+document.querySelectorAll(".choice .tx").forEach(function(b){b.onclick=function(){st.a=b.dataset.a;st.on[7]=false;save();syncSeg();renderCek()}});
 var flt="semua";
 function renderTips(){
  var h="",n=0;TIPS.forEach(function(t){if(flt!=="semua"&&t[0]!==flt)return;
-  h+='<article class="tip pop" style="--i:'+(n++)+'"><span class="k '+t[0]+'">'+t[0].charAt(0).toUpperCase()+t[0].slice(1)+"</span><h3>"+t[1]+"</h3><p>"+t[2]+'</p><span class="d">Prinsip: '+t[3]+"</span></article>"});
+  h+='<article class="tip note sk k-'+t[0]+'" style="--i:'+Math.min(n++,6)+'"><span class="kd">'+t[0]+"</span><h3>"+t[1]+"</h3><p>"+t[2]+'</p><span class="pr">Prinsip: '+t[3]+"</span></article>"});
  document.getElementById("tips-list").innerHTML=h}
-document.querySelectorAll(".filters .tx").forEach(function(b){
- b.onclick=function(){flt=b.dataset.f;document.querySelectorAll(".filters .tx").forEach(function(x){x.setAttribute("aria-pressed",x===b)});renderTips()}});
+document.querySelectorAll(".filters .tx").forEach(function(b){b.onclick=function(){flt=b.dataset.f;document.querySelectorAll(".filters .tx").forEach(function(x){x.setAttribute("aria-pressed",x===b)});renderTips()}});
+document.getElementById("tips-list").classList.add("st");
 document.getElementById("jebakan-list").innerHTML=TRAP.map(function(t){
- return "<details><summary>"+t[0]+'</summary><div class="in"><p><b>Mengapa bermasalah:</b> '+t[1]+"</p><p><b>Yang bisa dilakukan:</b> "+t[2]+"</p></div></details>"}).join("");
-var TABS=["tips","jebakan","dalil","istilah"];
-function showTab(n){TABS.forEach(function(x){var on=x===n;document.getElementById("p-"+x).hidden=!on;document.getElementById("t-"+x).setAttribute("aria-selected",on)})}
-document.querySelectorAll(".tabs .tx").forEach(function(b){b.onclick=function(){showTab(b.dataset.t)}});
-function route(scroll){var h=location.hash.slice(1);if(TABS.indexOf(h)>-1){showTab(h);if(scroll)document.getElementById("lainnya").scrollIntoView()}}
-window.addEventListener("hashchange",function(){route(true)});
-syncSeg();renderCek();renderTips();route(true);
-
-var pg=document.getElementById("pg"),tp=document.querySelector("header.top"),tk=false;
-function onScroll(){tk=false;var m=document.documentElement.scrollHeight-innerHeight;pg.style.transform="scaleX("+(m>0?Math.min(1,scrollY/m):0)+")";tp.classList.toggle("sc",scrollY>8)}
-addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
-if(document.documentElement.classList.contains("js")){
- var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
- [[".bism",0],[".hg h1",.12],[".hg .lead",.24],[".hg .cta",.36],[".more",.46],[".mihrab",.3],[".sec-h",0],[".tool > div",.05],[".verdict",.2],[".context",0],[".tabs",0]].forEach(function(p){
-  document.querySelectorAll(p[0]).forEach(function(e){e.classList.add("rv");e.style.setProperty("--d",p[1]+"s");io.observe(e)})})}
+ return '<details class="paper sk"><summary><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>'+t[0]+'</summary><div class="in"><p><b>Mengapa bermasalah:</b> '+t[1]+"</p><p><b>Yang bisa dilakukan:</b> "+t[2]+"</p></div></details>"}).join("");
+/* navigasi antar bagian */
+var VIEWS=["home","cek","tips","jebakan","dalil","istilah"],ORDER=["cek","tips","jebakan","dalil","istilah"],
+NAMES={home:"Beranda",cek:"Cek sebelum beli",tips:"Tips",jebakan:"Jebakan FOMO",dalil:"Dalil",istilah:"Istilah"},
+RM=document.documentElement.classList.contains("rm"),cur=null,tm=0;
+ORDER.forEach(function(n,i){
+ var nx=ORDER[(i+1)%ORDER.length],p=document.querySelector("#v-"+n+" .pager");
+ p.innerHTML='<a class="tx" href="#home"><svg class="ic"><use href="#i-back"/></svg>Beranda</a><a class="tx" href="#'+nx+'">'+(i===ORDER.length-1?"Ulangi cek sebelum beli":"Berikutnya: "+NAMES[nx])+'<svg class="ic"><use href="#i-arr"/></svg></a>'});
+function show(n){
+ var nx=document.getElementById("v-"+n);
+ if(nx===cur&&!tm)return;
+ if(tm){clearTimeout(tm);tm=0}
+ function go(){
+  if(cur&&cur!==nx){cur.hidden=true;cur.classList.remove("on","out")}
+  nx.classList.remove("out");nx.hidden=false;
+  document.body.dataset.view=n;window.scrollTo(0,0);
+  nx.querySelectorAll(".st>*").forEach(function(e,i){if(!e.hasAttribute("style")||e.style.getPropertyValue("--i")==="")e.style.setProperty("--i",Math.min(i,6))});
+  void nx.offsetWidth;nx.classList.add("on");
+  document.title=(n==="home"?"":NAMES[n]+" | ")+"Jeda Dulu: Investasi Sesuai Syariah";
+  document.querySelectorAll("nav a").forEach(function(a){if(a.getAttribute("href")==="#"+n)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  var hh=nx.querySelector("h1");if(hh){hh.setAttribute("tabindex","-1");hh.focus({preventScroll:true})}
+  cur=nx}
+ if(cur&&cur!==nx&&!RM){cur.classList.add("out");tm=setTimeout(function(){tm=0;go()},300)}else go()}
+function route(){var h=location.hash.slice(1);show(VIEWS.indexOf(h)>-1?h:"home")}
+window.addEventListener("hashchange",route);
+syncSeg();renderCek();renderTips();route();
 </script>
 </body>
 </html>
